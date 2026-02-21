@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/ui/images">
+    <file>images/logout.png</file>
+    <file>images/bg-image1.png</file>
+    <file>images/billing.png</file>
+    <file>images/doctor.png</file>
+    <file>images/appoint.png</file>
+    <file>images/bg-image.png</file>
+    <file>images/patients.png</file>
+  </qresource>
+</RCC>
